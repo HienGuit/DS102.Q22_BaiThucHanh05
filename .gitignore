@@ -1,0 +1,15 @@
+# Generated notebook and Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated segmentation results
+outputs/
+
+# Local environments and editor settings
+.venv/
+venv/
+.env
+.vscode/
+.idea/

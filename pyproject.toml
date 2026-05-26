@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numpy-clustering-models"
+version = "0.1.0"
+description = "NumPy implementations of K-means and Gaussian mixture EM with image segmentation."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter>=1.0", "nbconvert>=7.0"]
+test = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["clustering_models*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
